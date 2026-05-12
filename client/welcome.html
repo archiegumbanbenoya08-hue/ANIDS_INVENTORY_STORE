@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome | ANIDS Inventory Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="welcome-page">
+    <nav class="welcome-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-boxes"></i>
+                <span>ANIDS Store</span>
+            </div>
+            <div class="nav-auth">
+                <a href="login.html" class="btn-outline">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="badge-new">New Version 2.0</span>
+                <h1>Smart Inventory <br><span class="text-gradient">Management</span> for Modern Business</h1>
+                <p>Streamline your operations, track stock in real-time, and gain valuable insights with our professional inventory solution.</p>
+                <div class="hero-actions">
+                    <a href="login.html" class="btn-primary btn-lg">Get Started <i class="fas fa-arrow-right"></i></a>
+                    <a href="#features" class="btn-secondary btn-lg">Learn More</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>10k+</strong>
+                        <span>Items Tracked</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>99.9%</strong>
+                        <span>Accuracy</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>24/7</strong>
+                        <span>Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card main-visual">
+                    <div class="card-header">
+                        <div class="dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="card-body">
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                        <div class="skeleton-grid">
+                            <div class="skeleton-box"></div>
+                            <div class="skeleton-box"></div>
+                            <div class="skeleton-box"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="visual-card floating-card-1">
+                    <i class="fas fa-chart-line"></i>
+                    <span>+24% Growth</span>
+                </div>
+                <div class="visual-card floating-card-2">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Stock Updated</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="features" class="features-section">
+        <div class="section-header">
+            <h2>Why Choose ANIDS?</h2>
+            <p>Everything you need to manage your store efficiently.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Real-time Tracking</h3>
+                <p>Monitor your inventory levels as they change with instant updates.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Secure Access</h3>
+                <p>Role-based permissions ensure your data stays safe and accessible.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-file-invoice"></i>
+                <h3>Smart Reports</h3>
+                <p>Generate detailed reports and export them to PDF or Excel easily.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="welcome-footer">
+        <p>&copy; 2026 ANIDS Inventory Store. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Redirect to dashboard if already logged in
+        if (localStorage.getItem('token')) {
+            window.location.href = 'dashboard.html';
+        }
+    </script>
+</body>
+</html>
